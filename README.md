@@ -83,12 +83,11 @@ Status per 2026-12-19.
 
 ### ✅ Selesai
 - [x] Struktur repo dan audit baseline Linux Mint 22.3
-- [x] Installer Linux (`setup_linux.sh`, `install_optional.sh`)
+- [x] Installer Linux (`setup_linux.sh`, `install_optional.sh`), termasuk perbaikan Docker idempoten, URL Burp, dan folder Downloads
 - [x] Panduan proxy CA dan instrumentasi Frida/Objection
 - [x] Snippet Frida dasar dan template `network_security_config`
 
 ### 🔜 Berikutnya
-- [ ] Masukkan perbaikan installer (Docker idempoten, URL Burp, folder Downloads) dari branch `claude/zealous-noether-pr1yp4` ke `main`
 - [ ] Pasang dan verifikasi Burp Suite Community (installer sudah diunduh, belum dijalankan)
 - [x] Panduan analisis statis: JADX, Apktool, dan alur kerja MobSF
 - [ ] Lengkapi `setup_windows.ps1` dan jalankan audit baseline Windows 11
