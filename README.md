@@ -18,6 +18,7 @@ mobile-security-lab/
 │       └── frida_instrumentation.md# Frida & Objection workflow guide
 ├── scripts/
 │   ├── setup_linux.sh              # Linux automated environment installer
+│   ├── install_optional.sh         # Optional components (Ghidra, MobSF, Burp, ...)
 │   └── setup_windows.ps1           # Windows PowerShell setup script
 ├── configs/
 │   ├── README.md
@@ -71,3 +72,26 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 See the detailed baseline reports comparing system performance, driver compatibility, and tooling convenience:
 - [Linux Mint Baseline Audit](docs/audits/linux_mint_baseline.md)
 - [Windows 11 Baseline Audit](docs/audits/windows_11_baseline.md)
+
+---
+
+## 🗺️ Roadmap
+
+Status per 2026-12-19.
+
+### ✅ Selesai
+- [x] Struktur repo dan audit baseline Linux Mint 22.3
+- [x] Installer Linux (`setup_linux.sh`, `install_optional.sh`)
+- [x] Panduan proxy CA dan instrumentasi Frida/Objection
+- [x] Snippet Frida dasar dan template `network_security_config`
+
+### 🔜 Berikutnya
+- [ ] Masukkan perbaikan installer (Docker idempoten, URL Burp, folder Downloads) dari branch `claude/zealous-noether-pr1yp4` ke `main`
+- [ ] Pasang dan verifikasi Burp Suite Community (installer sudah diunduh, belum dijalankan)
+- [ ] Panduan analisis statis: JADX, Apktool, dan alur kerja MobSF
+- [ ] Lengkapi `setup_windows.ps1` dan jalankan audit baseline Windows 11
+
+### 💡 Nanti
+- [ ] Isi bagian perbandingan Linux vs Windows setelah audit Windows selesai
+- [ ] Tambah snippet Frida (mis. SSL pinning, enumerasi kelas native)
+- [ ] Alur kerja end-to-end dari APK target sampai laporan temuan
