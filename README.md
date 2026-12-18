@@ -14,6 +14,7 @@ mobile-security-lab/
 │   │   ├── linux_mint_baseline.md   # Baseline audit on Linux Mint 22.3
 │   │   └── windows_11_baseline.md  # Baseline audit on Windows 11
 │   └── guides/
+│       ├── static_analysis.md      # Apktool, JADX, MobSF static analysis
 │       ├── proxy_ca_setup.md       # Root CA injection for Android 7+
 │       └── frida_instrumentation.md# Frida & Objection workflow guide
 ├── scripts/
@@ -63,6 +64,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 ---
 
 ## 📖 Guides
+- [Static Analysis (Apktool, JADX, MobSF)](docs/guides/static_analysis.md) — decompiling and triaging an APK
 - [Proxy CA Setup (Android 7+)](docs/guides/proxy_ca_setup.md) — installing a Burp/mitmproxy CA into the system trust store
 - [Frida & Objection Instrumentation](docs/guides/frida_instrumentation.md) — dynamic instrumentation workflow
 
@@ -81,14 +83,13 @@ Status per 2026-12-19.
 
 ### ✅ Selesai
 - [x] Struktur repo dan audit baseline Linux Mint 22.3
-- [x] Installer Linux (`setup_linux.sh`, `install_optional.sh`)
+- [x] Installer Linux (`setup_linux.sh`, `install_optional.sh`), termasuk perbaikan Docker idempoten, URL Burp, dan folder Downloads
 - [x] Panduan proxy CA dan instrumentasi Frida/Objection
 - [x] Snippet Frida dasar dan template `network_security_config`
 
 ### 🔜 Berikutnya
-- [ ] Masukkan perbaikan installer (Docker idempoten, URL Burp, folder Downloads) dari branch `claude/zealous-noether-pr1yp4` ke `main`
 - [ ] Pasang dan verifikasi Burp Suite Community (installer sudah diunduh, belum dijalankan)
-- [ ] Panduan analisis statis: JADX, Apktool, dan alur kerja MobSF
+- [x] Panduan analisis statis: JADX, Apktool, dan alur kerja MobSF
 - [ ] Lengkapi `setup_windows.ps1` dan jalankan audit baseline Windows 11
 
 ### 💡 Nanti
