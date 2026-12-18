@@ -20,7 +20,8 @@ mobile-security-lab/
 ├── scripts/
 │   ├── setup_linux.sh              # Linux automated environment installer
 │   ├── install_optional.sh         # Optional components (Ghidra, MobSF, Burp, ...)
-│   └── setup_windows.ps1           # Windows PowerShell setup script
+│   ├── setup_windows.ps1           # Windows PowerShell setup script
+│   └── audit_windows.ps1           # Read-only data collector for the Windows audit
 ├── configs/
 │   ├── README.md
 │   └── network_security_config_debug.xml.template
@@ -90,7 +91,8 @@ Status per 2026-12-19.
 ### 🔜 Berikutnya
 - [ ] Pasang dan verifikasi Burp Suite Community (installer sudah diunduh, belum dijalankan)
 - [x] Panduan analisis statis: JADX, Apktool, dan alur kerja MobSF
-- [ ] Lengkapi `setup_windows.ps1` dan jalankan audit baseline Windows 11
+- [x] Lengkapi `setup_windows.ps1` dan tambah `audit_windows.ps1` (belum diuji di Windows)
+- [ ] Jalankan `setup_windows.ps1` dan `audit_windows.ps1` di Windows 11, lalu isi `windows_11_baseline.md`
 
 ### 💡 Nanti
 - [ ] Isi bagian perbandingan Linux vs Windows setelah audit Windows selesai
