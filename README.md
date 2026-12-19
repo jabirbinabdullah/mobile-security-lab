@@ -20,7 +20,8 @@ mobile-security-lab/
 ├── scripts/
 │   ├── setup_linux.sh              # Linux automated environment installer
 │   ├── install_optional.sh         # Optional components (Ghidra, MobSF, Burp, ...)
-│   └── setup_windows.ps1           # Windows PowerShell setup script
+│   ├── setup_windows.ps1           # Windows PowerShell setup script
+│   └── audit_windows.ps1           # Read-only data collector for the Windows audit
 ├── configs/
 │   ├── README.md
 │   └── network_security_config_debug.xml.template
@@ -89,7 +90,8 @@ Status per 2026-12-19. Audit Linux Mint di repo ini berasal dari mesin lain, buk
 
 ### 🔜 Berikutnya
 - [x] Panduan analisis statis: JADX, Apktool, dan alur kerja MobSF
-- [ ] Lengkapi `setup_windows.ps1` dan jalankan audit baseline Windows 11
+- [x] Lengkapi `setup_windows.ps1` dan tambah `audit_windows.ps1` (belum diuji di Windows)
+- [ ] Jalankan `setup_windows.ps1` dan `audit_windows.ps1` di Windows 11, lalu isi `windows_11_baseline.md`
 
 ### ⏸️ Ditunda
 Pengujian aplikasi mobile belum mendesak, dan server Linux yang dipakai sudah menghosting aplikasi lain dengan sumber daya terbatas (RAM sekitar 8 GiB, partisi `/` kecil, tanpa KVM). Pemasangan toolchain di server ini ditunda sampai ada kebutuhan pengujian.

@@ -1,8 +1,10 @@
 # Mobile App Security Lab — Windows 11 Baseline Audit
 
-- **Date:** [To be completed in Windows agy session]
-- **Host / Model:** Dell OptiPlex 3070
+- **Status:** ⏳ **Pending** — belum dijalankan di Windows
+- **Host / Model:** Dell OptiPlex 3070 (diharapkan sama dengan audit Linux)
 - **Operating System:** Windows 11 Pro / Home (x86_64)
+
+> **Cara mengisi:** di Windows, jalankan `.\scripts\audit_windows.ps1 | Tee-Object audit_windows_output.md` (read-only), lalu salin hasilnya ke dokumen ini dan ganti status di atas.
 
 ---
 
