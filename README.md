@@ -79,7 +79,7 @@ See the detailed baseline reports comparing system performance, driver compatibi
 
 ## 🗺️ Roadmap
 
-Status per 2026-12-19.
+Status per 2026-12-19. Audit Linux Mint di repo ini berasal dari mesin lain, bukan server yang sekarang dipakai.
 
 ### ✅ Selesai
 - [x] Struktur repo dan audit baseline Linux Mint 22.3
@@ -88,9 +88,19 @@ Status per 2026-12-19.
 - [x] Snippet Frida dasar dan template `network_security_config`
 
 ### 🔜 Berikutnya
-- [ ] Pasang dan verifikasi Burp Suite Community (installer sudah diunduh, belum dijalankan)
 - [x] Panduan analisis statis: JADX, Apktool, dan alur kerja MobSF
 - [ ] Lengkapi `setup_windows.ps1` dan jalankan audit baseline Windows 11
+
+### ⏸️ Ditunda
+Pengujian aplikasi mobile belum mendesak, dan server Linux yang dipakai sudah menghosting aplikasi lain dengan sumber daya terbatas (RAM sekitar 8 GiB, partisi `/` kecil, tanpa KVM). Pemasangan toolchain di server ini ditunda sampai ada kebutuhan pengujian.
+
+- [ ] Pasang toolchain secara bertahap, bukan menjalankan kedua skrip utuh:
+  1. JADX, Apktool, dan venv Frida/Objection di `/home` (tanpa `sudo`)
+  2. `adb`, `apksigner`, `zipalign` lewat APT, cek dulu dengan `apt --dry-run`
+- [ ] Lewati di server ini: Docker MobSF (MobSF sudah terpasang dari source), Ghidra, dan JDK 17 tambahan (JDK 21 sudah ada)
+- [ ] Pasang dan verifikasi Burp Suite Community
+- [ ] Selidiki KVM (`/dev/kvm` tidak ada) jika emulator AVD dibutuhkan
+- [ ] Tulis audit baseline khusus mesin ini; audit Linux saat ini dibuat di mesin lain
 
 ### 💡 Nanti
 - [ ] Isi bagian perbandingan Linux vs Windows setelah audit Windows selesai
